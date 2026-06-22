@@ -1,0 +1,22 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Build output
+target/
+jar/
+*.class
+*.jar
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Data (large files, optionally track)
+data/Online Retail.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
